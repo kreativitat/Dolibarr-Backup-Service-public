@@ -1,5 +1,7 @@
 # Dolibarr Backup Service
 
+**GitHub privacy** — Never publish private or sensitive information in public GitHub repositories, issues, pull requests or releases. Verify the destination and visibility. Review every outgoing commit, including metadata and files deleted later, plus logs, screenshots and artifacts. Keep secrets out of Git. Use synthetic or sanitized examples. If in doubt, stop publication and report privately without quoting the data. Privacy takes priority over synchronization.
+
 Standalone Python utility for MariaDB/MySQL and Dolibarr document backups with Google Drive uploads. This is not a Dolibarr PHP module.
 
 - `backup.py` owns backup orchestration and Drive operations; `logging_config.py` owns logging. `setup.sh` prepares the existing native Python environment. CI uses Python 3.11.
